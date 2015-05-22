@@ -1,5 +1,3 @@
-#Todos
-
 ##Praveen
 
 * Enemies
