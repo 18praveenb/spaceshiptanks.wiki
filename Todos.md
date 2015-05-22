@@ -1,8 +1,8 @@
-##Praveen
+Praveen
 
 * Enemies
 * Collisions
 
-##Patrick
+Patrick
 
 * Bullets
